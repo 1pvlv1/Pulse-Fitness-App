@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<Application
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Pulse.App">
+
+    <Application.Resources>
+        <ResourceDictionary>
+
+            <!-- Цветовая палитра Pulse -->
+            <Color x:Key="BackgroundColor">#F5F2EC</Color>
+            <Color x:Key="SurfaceColor">#EAE6DF</Color>
+            <Color x:Key="CardColor">#D8D0C3</Color>
+            <Color x:Key="PrimaryColor">#252522</Color>
+            <Color x:Key="SecondaryColor">#8C8982</Color>
+            <Color x:Key="AccentColor">#B8AA96</Color>
+
+            <Style TargetType="ContentPage">
+                <Setter Property="BackgroundColor"
+                        Value="{StaticResource BackgroundColor}" />
+            </Style>
+
+            <Style TargetType="Label">
+                <Setter Property="TextColor"
+                        Value="{StaticResource PrimaryColor}" />
+            </Style>
+
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

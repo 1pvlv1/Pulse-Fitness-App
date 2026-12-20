@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Pulse.Pages.MorePage"
+    Title="Ещё"
+    BackgroundColor="{StaticResource BackgroundColor}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24,20" Spacing="22">
+
+            <!-- Заголовок -->
+            <VerticalStackLayout Spacing="5">
+                <Label
+                    Text="Ещё"
+                    FontSize="30"
+                    FontAttributes="Bold" />
+
+                <Label
+                    Text="Всё важное о Pulse Black"
+                    FontSize="14"
+                    TextColor="{StaticResource SecondaryColor}" />
+            </VerticalStackLayout>
+
+            <!-- Карточка клуба -->
+            <Border
+                BackgroundColor="{StaticResource PrimaryColor}"
+                StrokeThickness="0"
+                Padding="22"
+                StrokeShape="RoundRectangle 20">
+
+                <VerticalStackLayout Spacing="12">
+                    <Label
+                        Text="PULSE BLACK"
+                        FontSize="12"
+                        CharacterSpacing="2"
+                        TextColor="{StaticResource AccentColor}" />
+
+                    <Label
+                        Text="Больше, чем фитнес."
+                        FontSize="23"
+                        FontAttributes="Bold"
+                        TextColor="#F5F2EC" />
+
+                    <Label
+                        Text="Пространство для движения, энергии и новых достижений."
+                        FontSize="13"
+                        TextColor="#C5C1B9" />
+
+                    <Button
+                        Text="О клубе"
+                        Clicked="OnClubClicked"
+                        BackgroundColor="#F5F2EC"
+                        TextColor="#252522"
+                        CornerRadius="12"
+                        HeightRequest="46"
+                        Margin="0,5,0,0" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Информация -->
+            <VerticalStackLayout Spacing="12">
+
+                <Label
+                    Text="ИНФОРМАЦИЯ"
+                    FontSize="11"
+                    CharacterSpacing="1.5"
+                    TextColor="{StaticResource SecondaryColor}" />
+
+                <Border
+                    BackgroundColor="{StaticResource SurfaceColor}"
+                    StrokeThickness="0"
+                    Padding="18"
+                    StrokeShape="RoundRectangle 16">
+
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnContactsClicked" />
+                    </Border.GestureRecognizers>
+
+                    <Grid ColumnDefinitions="*,Auto">
+                        <VerticalStackLayout Spacing="4">
+                            <Label
+                                Text="Контакты"
+                                FontSize="17"
+                                FontAttributes="Bold" />
+                            <Label
+                                Text="Как с нами связаться"
+                                FontSize="13"
+                                TextColor="{StaticResource SecondaryColor}" />
+                        </VerticalStackLayout>
+
+                        <Label
+                            Grid.Column="1"
+                            Text="›"
+                            FontSize="28"
+                            TextColor="{StaticResource SecondaryColor}"
+                            VerticalOptions="Center" />
+                    </Grid>
+                </Border>
+
+                <Border
+                    BackgroundColor="{StaticResource SurfaceColor}"
+                    StrokeThickness="0"
+                    Padding="18"
+                    StrokeShape="RoundRectangle 16">
+
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnRulesClicked" />
+                    </Border.GestureRecognizers>
+
+                    <Grid ColumnDefinitions="*,Auto">
+                        <VerticalStackLayout Spacing="4">
+                            <Label
+                                Text="Правила клуба"
+                                FontSize="17"
+                                FontAttributes="Bold" />
+                            <Label
+                                Text="Условия посещения"
+                                FontSize="13"
+                                TextColor="{StaticResource SecondaryColor}" />
+                        </VerticalStackLayout>
+
+                        <Label
+                            Grid.Column="1"
+                            Text="›"
+                            FontSize="28"
+                            TextColor="{StaticResource SecondaryColor}"
+                            VerticalOptions="Center" />
+                    </Grid>
+                </Border>
+            </VerticalStackLayout>
+
+            <!-- Настройки и помощь -->
+            <VerticalStackLayout Spacing="12">
+
+                <Label
+                    Text="ПРИЛОЖЕНИЕ"
+                    FontSize="11"
+                    CharacterSpacing="1.5"
+                    TextColor="{StaticResource SecondaryColor}" />
+
+                <Border
+                    BackgroundColor="{StaticResource SurfaceColor}"
+                    StrokeThickness="0"
+                    Padding="18"
+                    StrokeShape="RoundRectangle 16">
+
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnSettingsClicked" />
+                    </Border.GestureRecognizers>
+
+                    <Grid ColumnDefinitions="*,Auto">
+                        <VerticalStackLayout Spacing="4">
+                            <Label
+                                Text="Настройки"
+                                FontSize="17"
+                                FontAttributes="Bold" />
+                            <Label
+                                Text="Параметры приложения"
+                                FontSize="13"
+                                TextColor="{StaticResource SecondaryColor}" />
+                        </VerticalStackLayout>
+
+                        <Label
+                            Grid.Column="1"
+                            Text="›"
+                            FontSize="28"
+                            TextColor="{StaticResource SecondaryColor}"
+                            VerticalOptions="Center" />
+                    </Grid>
+                </Border>
+
+                <Border
+                    BackgroundColor="{StaticResource SurfaceColor}"
+                    StrokeThickness="0"
+                    Padding="18"
+                    StrokeShape="RoundRectangle 16">
+
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnHelpClicked" />
+                    </Border.GestureRecognizers>
+
+                    <Grid ColumnDefinitions="*,Auto">
+                        <VerticalStackLayout Spacing="4">
+                            <Label
+                                Text="Помощь и поддержка"
+                                FontSize="17"
+                                FontAttributes="Bold" />
+                            <Label
+                                Text="Ответы на вопросы"
+                                FontSize="13"
+                                TextColor="{StaticResource SecondaryColor}" />
+                        </VerticalStackLayout>
+
+                        <Label
+                            Grid.Column="1"
+                            Text="›"
+                            FontSize="28"
+                            TextColor="{StaticResource SecondaryColor}"
+                            VerticalOptions="Center" />
+                    </Grid>
+                </Border>
+            </VerticalStackLayout>
+
+            <!-- Подвал -->
+            <VerticalStackLayout Spacing="5" Margin="0,8,0,10">
+                <Label
+                    Text="PULSE BLACK"
+                    FontSize="11"
+                    CharacterSpacing="2"
+                    TextColor="{StaticResource SecondaryColor}"
+                    HorizontalOptions="Center" />
+
+                <Label
+                    Text="Версия приложения 1.0.0"
+                    FontSize="11"
+                    TextColor="{StaticResource SecondaryColor}"
+                    HorizontalOptions="Center" />
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

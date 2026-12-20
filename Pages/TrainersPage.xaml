@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Pulse.Pages.TrainersPage"
+    Title="Тренеры"
+    BackgroundColor="{StaticResource BackgroundColor}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24,20" Spacing="22">
+
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Наши тренеры"
+                       FontSize="30"
+                       FontAttributes="Bold" />
+
+                <Label Text="Команда профессионалов Pulse Black"
+                       FontSize="14"
+                       TextColor="{StaticResource SecondaryColor}" />
+            </VerticalStackLayout>
+
+            <!-- Тренер 1 -->
+            <Border BackgroundColor="{StaticResource SurfaceColor}"
+                    StrokeThickness="0"
+                    Padding="18"
+                    StrokeShape="RoundRectangle 18">
+                <VerticalStackLayout Spacing="12">
+                    <Border BackgroundColor="{StaticResource CardColor}"
+                            HeightRequest="110"
+                            StrokeThickness="0"
+                            StrokeShape="RoundRectangle 14">
+                        <Label Text="А"
+                               FontSize="48"
+                               FontAttributes="Bold"
+                               HorizontalOptions="Center"
+                               VerticalOptions="Center" />
+                    </Border>
+
+                    <Label Text="АЛЕКСАНДР"
+                           FontSize="11"
+                           CharacterSpacing="1.5"
+                           TextColor="{StaticResource SecondaryColor}" />
+
+                    <Label Text="Александр"
+                           FontSize="21"
+                           FontAttributes="Bold" />
+
+                    <Label Text="Функциональный тренинг"
+                           FontSize="14"
+                           TextColor="{StaticResource SecondaryColor}" />
+
+                    <Label Text="Помогает развивать силу, выносливость и общую физическую подготовку."
+                           FontSize="13" />
+
+                    <Button Text="Подробнее"
+                            Clicked="OnAlexanderClicked"
+                            BackgroundColor="{StaticResource PrimaryColor}"
+                            TextColor="{StaticResource BackgroundColor}"
+                            CornerRadius="12"
+                            HeightRequest="44" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Тренер 2 -->
+            <Border BackgroundColor="{StaticResource SurfaceColor}"
+                    StrokeThickness="0"
+                    Padding="18"
+                    StrokeShape="RoundRectangle 18">
+                <VerticalStackLayout Spacing="12">
+                    <Border BackgroundColor="{StaticResource CardColor}"
+                            HeightRequest="110"
+                            StrokeThickness="0"
+                            StrokeShape="RoundRectangle 14">
+                        <Label Text="М"
+                               FontSize="48"
+                               FontAttributes="Bold"
+                               HorizontalOptions="Center"
+                               VerticalOptions="Center" />
+                    </Border>
+
+                    <Label Text="МАРИЯ"
+                           FontSize="11"
+                           CharacterSpacing="1.5"
+                           TextColor="{StaticResource SecondaryColor}" />
+
+                    <Label Text="Мария"
+                           FontSize="21"
+                           FontAttributes="Bold" />
+
+                    <Label Text="Йога и растяжка"
+                           FontSize="14"
+                           TextColor="{StaticResource SecondaryColor}" />
+
+                    <Label Text="Помогает улучшить гибкость, осанку и восстановить баланс тела."
+                           FontSize="13" />
+
+                    <Button Text="Подробнее"
+                            Clicked="OnMariaClicked"
+                            BackgroundColor="{StaticResource PrimaryColor}"
+                            TextColor="{StaticResource BackgroundColor}"
+                            CornerRadius="12"
+                            HeightRequest="44" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Тренер 3 -->
+            <Border BackgroundColor="{StaticResource SurfaceColor}"
+                    StrokeThickness="0"
+                    Padding="18"
+                    StrokeShape="RoundRectangle 18">
+                <VerticalStackLayout Spacing="12">
+                    <Border BackgroundColor="{StaticResource CardColor}"
+                            HeightRequest="110"
+                            StrokeThickness="0"
+                            StrokeShape="RoundRectangle 14">
+                        <Label Text="Д"
+                               FontSize="48"
+                               FontAttributes="Bold"
+                               HorizontalOptions="Center"
+                               VerticalOptions="Center" />
+                    </Border>
+
+                    <Label Text="ДМИТРИЙ"
+                           FontSize="11"
+                           CharacterSpacing="1.5"
+                           TextColor="{StaticResource SecondaryColor}" />
+
+                    <Label Text="Дмитрий"
+                           FontSize="21"
+                           FontAttributes="Bold" />
+
+                    <Label Text="Силовые тренировки"
+                           FontSize="14"
+                           TextColor="{StaticResource SecondaryColor}" />
+
+                    <Label Text="Специализируется на силовой подготовке и работе над физической формой."
+                           FontSize="13" />
+
+                    <Button Text="Подробнее"
+                            Clicked="OnDmitryClicked"
+                            BackgroundColor="{StaticResource PrimaryColor}"
+                            TextColor="{StaticResource BackgroundColor}"
+                            CornerRadius="12"
+                            HeightRequest="44" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Label Text="PULSE BLACK"
+                   FontSize="11"
+                   CharacterSpacing="2"
+                   TextColor="{StaticResource SecondaryColor}"
+                   HorizontalOptions="Center"
+                   Margin="0,8,0,10" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
